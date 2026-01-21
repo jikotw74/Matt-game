@@ -75,3 +75,7 @@ Thumbs.db
 
 # Rider
 .idea/
+
+# Project specific
+.claude/
+PartyDemo_clone_0/
