@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cc1cf5280dae3f469b3efed8f33a91d, type: 3}
+  m_Name: Question_MirrorNetworking
+  m_EditorClassIdentifier: 
+  questionText: "Mirror \u7528\u65BC\u4EC0\u9EBC\u529F\u80FD\uFF1F"
+  options:
+  - "\u7DB2\u8DEF\u540C\u6B65"
+  - "UI \u8A2D\u8A08"
+  - "\u7269\u7406\u6A21\u64EC"
+  - "\u97F3\u6548\u8655\u7406"
+  correctAnswerIndex: 0
+  timeLimit: 10
+  category: "Mirror \u7DB2\u8DEF"
+  difficulty: 2
